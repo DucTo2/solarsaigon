@@ -15,7 +15,7 @@ const tags = process.argv.slice(2);
 const payloads = tags.map((tag) => {
   const sqlPath = path.join(cursor, `_query-${tag}.sql`);
   const payPath = path.join(cursor, `_pay-${tag}.json`);
-  let query, project_id = 'ceiuwiamqszmxmqtbemy';
+  let query, project_id = 'mawmyaynornoxowvmjva';
   if (fs.existsSync(sqlPath)) query = fs.readFileSync(sqlPath, 'utf8');
   else if (fs.existsSync(payPath)) {
     const j = JSON.parse(fs.readFileSync(payPath, 'utf8'));

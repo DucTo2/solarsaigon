@@ -4,7 +4,7 @@ import path from 'path';
 
 const tmp = process.env.TEMP || 'C:\\Users\\Administrator\\AppData\\Local\\Temp';
 const kind = process.argv[2]; // plain-d00 | merged-0
-const project_id = 'ceiuwiamqszmxmqtbemy';
+const project_id = 'mawmyaynornoxowvmjva';
 
 let query;
 if (kind.startsWith('plain-d')) {

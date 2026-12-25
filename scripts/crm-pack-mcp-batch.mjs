@@ -14,7 +14,7 @@ for (let i = start; i < start + count && i <= 122; i++) {
   if (!fs.existsSync(sqlPath)) break;
   batch.push({
     tag,
-    project_id: 'ceiuwiamqszmxmqtbemy',
+    project_id: 'mawmyaynornoxowvmjva',
     query: fs.readFileSync(sqlPath, 'utf8'),
   });
 }

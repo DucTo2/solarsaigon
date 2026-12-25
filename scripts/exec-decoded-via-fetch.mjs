@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 
 const decodedDir = path.join(process.env.TEMP || 'C:\\Users\\Administrator\\AppData\\Local\\Temp', 'crm-decoded');
-const projectId = 'ceiuwiamqszmxmqtbemy';
+const projectId = 'mawmyaynornoxowvmjva';
 const start = Number(process.argv[2] ?? 0);
 const end = Number(process.argv[3] ?? 30);
 const concurrency = Number(process.argv[4] ?? 4);

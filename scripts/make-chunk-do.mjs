@@ -12,7 +12,7 @@ for (const c of names) {
   fs.writeFileSync(path.join(outDir, `${c}-do.sql`), sql, 'utf8');
   fs.writeFileSync(
     path.join(outDir, `mcp-${c}-do.json`),
-    JSON.stringify({ project_id: 'ceiuwiamqszmxmqtbemy', query: sql })
+    JSON.stringify({ project_id: 'mawmyaynornoxowvmjva', query: sql })
   );
   console.log(c, sql.length);
 }

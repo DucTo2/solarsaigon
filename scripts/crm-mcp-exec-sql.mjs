@@ -1,13 +1,13 @@
 /**
  * Read SQL/JSON payload and print MCP execute_sql args as one JSON line (UTF-8).
- * Agent: node crm-mcp-exec-sql.mjs .cursor/_query-014.sql ceiuwiamqszmxmqtbemy
+ * Agent: node crm-mcp-exec-sql.mjs .cursor/_query-014.sql mawmyaynornoxowvmjva
  *        node crm-mcp-exec-sql.mjs .cursor/_pay-014.json
  */
 import fs from 'fs';
 import path from 'path';
 
 const fp = process.argv[2];
-const projectId = process.argv[3] || 'ceiuwiamqszmxmqtbemy';
+const projectId = process.argv[3] || 'mawmyaynornoxowvmjva';
 if (!fp) {
   console.error('usage: node crm-mcp-exec-sql.mjs <file> [project_id]');
   process.exit(1);

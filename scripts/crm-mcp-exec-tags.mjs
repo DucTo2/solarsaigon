@@ -10,7 +10,7 @@ import path from 'path';
 
 const tags = (process.argv[2] || '').split(',').filter(Boolean);
 const cursor = path.join(process.cwd(), '.cursor');
-const projectId = 'ceiuwiamqszmxmqtbemy';
+const projectId = 'mawmyaynornoxowvmjva';
 
 for (const tag of tags) {
   const fp = path.join(cursor, `_mcp-call-${tag}.json`);

@@ -4,7 +4,7 @@
  * Uses the CI refresh token in FIREBASE_TOKEN (never printed).
  * Keeps the live release and drops older releases plus preview channels.
  */
-const SITE = process.env.FIREBASE_HOSTING_SITE || 'quang-thanh-solar-erp';
+const SITE = process.env.FIREBASE_HOSTING_SITE || 'solar-sai-gon-erp';
 const KEEP = 2;
 const CLIENT_ID = '563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com';
 const CLIENT_SECRET = 'j9iVZfS8kkCEFUPaAeJV0sAi';

@@ -6,7 +6,7 @@ import fs from 'fs';
 import path from 'path';
 
 const dir = 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\crm-tiny';
-const projectId = 'ceiuwiamqszmxmqtbemy';
+const projectId = 'mawmyaynornoxowvmjva';
 const progressPath = 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\tiny-progress.json';
 
 function getToken() {

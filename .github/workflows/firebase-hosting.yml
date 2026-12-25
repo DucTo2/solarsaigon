@@ -1,6 +1,6 @@
 ﻿name: Deploy Firebase Hosting
 
-# Mỗi lần push lên main/master → deploy app.quangthanhsolar.com
+# Mỗi lần push lên main/master → deploy solar-sai-gon-erp.web.app
 on:
   push:
     branches:
@@ -32,6 +32,7 @@ jobs:
       - name: Free Hosting storage
         env:
           FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_HOSTING_SITE: solar-sai-gon-erp
         run: node scripts/prune-hosting-releases.js
 
       - name: Deploy Hosting
@@ -42,4 +43,4 @@ jobs:
             echo "::error::Missing GitHub secret FIREBASE_TOKEN. Add it under Settings → Secrets and variables → Actions."
             exit 1
           fi
-          firebase deploy --only hosting --project quang-thanh-solar-erp --non-interactive
+          firebase deploy --only hosting --project solar-sai-gon-erp --non-interactive

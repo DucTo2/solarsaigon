@@ -23,7 +23,7 @@ for (const tag of batch) {
   if (!fs.existsSync(jpath)) {
     const sql = path.join(tmp, 'crm-b64-do', `${tag}.sql`);
     if (fs.existsSync(sql)) {
-      fs.writeFileSync(jpath, JSON.stringify({ project_id: 'ceiuwiamqszmxmqtbemy', query: fs.readFileSync(sql, 'utf8') }));
+      fs.writeFileSync(jpath, JSON.stringify({ project_id: 'mawmyaynornoxowvmjva', query: fs.readFileSync(sql, 'utf8') }));
     }
   }
   console.log(tag, fs.existsSync(jpath) ? 'ready' : 'MISSING');

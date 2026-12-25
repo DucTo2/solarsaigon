@@ -13,7 +13,7 @@ if (kind === 'exec') {
   fp = path.join(tmp, 'tiny-mcp-args', `${tag}.json`);
 } else if (kind === 'tiny-sql') {
   const sql = fs.readFileSync(path.join(tmp, 'crm-tiny', `${tag}.sql`), 'utf8');
-  process.stdout.write(JSON.stringify({ project_id: 'ceiuwiamqszmxmqtbemy', query: sql }));
+  process.stdout.write(JSON.stringify({ project_id: 'mawmyaynornoxowvmjva', query: sql }));
   process.exit(0);
 } else if (kind === 'b') {
   fp = path.join(tmp, 'crm-mcp-out', `${tag}.json`);

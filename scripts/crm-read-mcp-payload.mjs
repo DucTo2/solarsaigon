@@ -4,5 +4,5 @@ const file = process.argv[2];
 const raw = fs.readFileSync(file, 'utf8');
 let payload;
 if (file.endsWith('.json')) payload = JSON.parse(raw);
-else payload = { project_id: 'ceiuwiamqszmxmqtbemy', query: raw };
+else payload = { project_id: 'mawmyaynornoxowvmjva', query: raw };
 process.stdout.write(JSON.stringify(payload));

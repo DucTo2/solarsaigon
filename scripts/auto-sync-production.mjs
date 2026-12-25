@@ -10,6 +10,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+console.error("Auto-sync is disabled until Solar Sài Gòn has its own Firebase project and domain.");
+process.exit(1);
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEBOUNCE_MS = Number(process.env.SYNC_DEBOUNCE_MS || 8000);
 const TOKEN_FILE = path.join(ROOT, ".firebase-ci-token");
