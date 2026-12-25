@@ -1,15 +1,12 @@
 {
   "appId": "com.quangthanhsolar.erp",
-  "appName": "Quang Thanh Solar ERP",
+  "appName": "Solar Sài Gòn ERP",
   "webDir": "www",
   "server": {
-    "url": "https://app.quangthanhsolar.com",
     "androidScheme": "https",
     "allowNavigation": [
-      "app.quangthanhsolar.com",
-      "*.quangthanhsolar.com",
       "*.supabase.co",
-      "ceiuwiamqszmxmqtbemy.supabase.co"
+      "mawmyaynornoxowvmjva.supabase.co"
     ]
   },
   "plugins": {

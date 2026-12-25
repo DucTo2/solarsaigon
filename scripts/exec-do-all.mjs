@@ -3,7 +3,7 @@ import path from 'path';
 
 const tmp = 'C:\\Users\\Administrator\\AppData\\Local\\Temp';
 const tokenPath = path.join(process.env.USERPROFILE || '', '.supabase', 'access-token');
-const projectId = 'ceiuwiamqszmxmqtbemy';
+const projectId = 'mawmyaynornoxowvmjva';
 const start = Number(process.argv[2] ?? 1);
 const end = Number(process.argv[3] ?? 30);
 const concurrency = Number(process.argv[4] ?? 1);

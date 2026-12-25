@@ -27,6 +27,6 @@ const outJson = path.join(cursorDir, `_mcp-call-combo-${label}.json`);
 fs.writeFileSync(outSql, query);
 fs.writeFileSync(
   outJson,
-  JSON.stringify({ project_id: 'ceiuwiamqszmxmqtbemy', query })
+  JSON.stringify({ project_id: 'mawmyaynornoxowvmjva', query })
 );
 console.log(JSON.stringify({ label, qlen: query.length, outJson }));

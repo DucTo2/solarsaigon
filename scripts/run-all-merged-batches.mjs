@@ -22,7 +22,7 @@ function getToken() {
 }
 
 const token = getToken();
-const projectId = 'ceiuwiamqszmxmqtbemy';
+const projectId = 'mawmyaynornoxowvmjva';
 const url = `https://api.supabase.com/v1/projects/${projectId}/database/query`;
 
 async function runBatch(b) {

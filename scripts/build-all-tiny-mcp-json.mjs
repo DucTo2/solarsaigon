@@ -5,7 +5,7 @@ import path from 'path';
 const tmp = process.env.TEMP || 'C:\\Users\\Administrator\\AppData\\Local\\Temp';
 const src = path.join(tmp, 'crm-tiny');
 const out = path.join(tmp, 'tiny-mcp-args');
-const project_id = 'ceiuwiamqszmxmqtbemy';
+const project_id = 'mawmyaynornoxowvmjva';
 fs.mkdirSync(out, { recursive: true });
 
 for (let i = 0; i <= 122; i++) {

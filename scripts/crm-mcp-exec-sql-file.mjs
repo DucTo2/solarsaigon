@@ -12,7 +12,7 @@ if (!file) {
 }
 const query = fs.readFileSync(file, 'utf8');
 const payload = JSON.stringify({
-  project_id: 'ceiuwiamqszmxmqtbemy',
+  project_id: 'mawmyaynornoxowvmjva',
   query,
   _file: file.replace(/\\/g, '/').split('/').pop(),
 });

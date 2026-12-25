@@ -12,4 +12,4 @@ if (!fs.existsSync(fp)) {
   process.exit(1);
 }
 const query = fs.readFileSync(fp, 'utf8');
-process.stdout.write(`ceiuwiamqszmxmqtbemy\t${query.length}\t${tag}`);
+process.stdout.write(`mawmyaynornoxowvmjva\t${query.length}\t${tag}`);

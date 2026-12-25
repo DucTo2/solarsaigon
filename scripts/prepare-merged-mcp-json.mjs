@@ -8,7 +8,7 @@ for (let b = 0; b < 8; b++) {
   const query = fs.readFileSync(path.join(merged, `batch${b}.sql`), 'utf8');
   fs.writeFileSync(
     path.join(out, `batch${b}.json`),
-    JSON.stringify({ project_id: 'ceiuwiamqszmxmqtbemy', query }),
+    JSON.stringify({ project_id: 'mawmyaynornoxowvmjva', query }),
     'utf8'
   );
   console.log('batch' + b, query.length);

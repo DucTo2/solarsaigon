@@ -6,7 +6,7 @@ if (!file) {
   console.error('usage: node crm-mcp-load-query.mjs <path.json|.sql>');
   process.exit(1);
 }
-let project_id = 'ceiuwiamqszmxmqtbemy';
+let project_id = 'mawmyaynornoxowvmjva';
 let query;
 if (file.endsWith('.json')) {
   const j = JSON.parse(fs.readFileSync(file, 'utf8'));

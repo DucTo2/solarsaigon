@@ -16,7 +16,7 @@ fs.mkdirSync(out, { recursive: true });
 for (let i = start; i <= end; i++) {
   const tag = String(i).padStart(2, '0');
   const query = fs.readFileSync(path.join(decoded, `d${tag}.sql`), 'utf8');
-  const j = { project_id: 'ceiuwiamqszmxmqtbemy', query };
+  const j = { project_id: 'mawmyaynornoxowvmjva', query };
   fs.writeFileSync(path.join(out, `d${tag}.json`), JSON.stringify(j), 'utf8');
   console.log(tag, query.length);
 }

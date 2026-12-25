@@ -8,4 +8,4 @@ import path from 'path';
 const tag = String(process.argv[2] ?? '01').padStart(2, '0');
 const decoded = path.join(process.env.TEMP || 'C:\\Users\\Administrator\\AppData\\Local\\Temp', 'crm-decoded');
 const query = fs.readFileSync(path.join(decoded, `d${tag}.sql`), 'utf8');
-process.stdout.write(JSON.stringify({ project_id: 'ceiuwiamqszmxmqtbemy', query }));
+process.stdout.write(JSON.stringify({ project_id: 'mawmyaynornoxowvmjva', query }));

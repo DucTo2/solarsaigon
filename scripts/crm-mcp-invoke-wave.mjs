@@ -40,7 +40,7 @@ for (const tag of meta.tags) {
   const j = JSON.parse(fs.readFileSync(file, 'utf8'));
   payloads.push({
     tag,
-    project_id: j.project_id || 'ceiuwiamqszmxmqtbemy',
+    project_id: j.project_id || 'mawmyaynornoxowvmjva',
     query: j.query,
   });
 }
