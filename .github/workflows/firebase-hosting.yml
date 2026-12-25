@@ -1,8 +1,16 @@
 ﻿name: Deploy Firebase Hosting
 
-# Solar Sài Gòn chưa có Firebase project id. Không deploy lên project Quang Thanh.
+# Mỗi lần push lên main/master → deploy solar-sai-gon-erp.web.app
 on:
+  push:
+    branches:
+      - main
+      - master
   workflow_dispatch:
+
+concurrency:
+  group: firebase-hosting-production
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -10,7 +18,29 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: Wait for Solar Sài Gòn Firebase project
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Firebase CLI
+        run: npm install -g firebase-tools
+
+      - name: Free Hosting storage
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_HOSTING_SITE: solar-sai-gon-erp
+        run: node scripts/prune-hosting-releases.js
+
+      - name: Deploy Hosting
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
         run: |
-          echo "::error::Firebase project id for Solar Sài Gòn is not set yet. Add it before enabling deploy."
-          exit 1
+          if [ -z "$FIREBASE_TOKEN" ]; then
+            echo "::error::Missing GitHub secret FIREBASE_TOKEN. Add it under Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+          firebase deploy --only hosting --project solar-sai-gon-erp --non-interactive

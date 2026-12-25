@@ -3,8 +3,11 @@
   "appName": "Solar Sài Gòn ERP",
   "webDir": "www",
   "server": {
+    "url": "https://solar-sai-gon-erp.web.app",
     "androidScheme": "https",
     "allowNavigation": [
+      "solar-sai-gon-erp.web.app",
+      "solar-sai-gon-erp.firebaseapp.com",
       "*.supabase.co",
       "mawmyaynornoxowvmjva.supabase.co"
     ]

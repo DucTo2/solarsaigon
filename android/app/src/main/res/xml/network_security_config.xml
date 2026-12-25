@@ -6,7 +6,8 @@
         </trust-anchors>
     </base-config>
     <domain-config cleartextTrafficPermitted="false">
-        <domain includeSubdomains="true">quangthanhsolar.com</domain>
+        <domain includeSubdomains="true">web.app</domain>
+        <domain includeSubdomains="true">firebaseapp.com</domain>
         <domain includeSubdomains="true">supabase.co</domain>
     </domain-config>
 </network-security-config>
