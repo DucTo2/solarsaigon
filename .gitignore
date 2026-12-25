@@ -1,0 +1,48 @@
+﻿node_modules/
+.DS_Store
+Thumbs.db
+
+# Secrets / signing
+*.keystore
+*.jks
+mobile-release.keystore
+android/keystore.properties
+keystore.properties
+local.properties
+.env
+.env.*
+!.env.example
+.firebase-ci-token
+.auto-sync.lock
+
+# Build / IDE
+.idea/
+*.iml
+**/.gradle/
+**/build/
+dist/
+.capacitor/
+*.log
+.firebase/
+
+# Apple signing secrets — never commit
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+firebase-debug.log
+firebase-debug.*.log
+supabase/.temp/
+
+# Original manufacturer photos used only while cropping catalog images.
+# Served thumbnails live in assets/products. Kept out of deploys for size.
+assets/product-src/
+
+# Local backups / agent temp junk
+*.bak
+*.bak*
+index.html.bak-section-img
+.cursor/_*
+.cursor/_*/
+scripts/_*
+scripts/**/_*

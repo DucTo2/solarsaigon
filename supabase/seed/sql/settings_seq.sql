@@ -1,0 +1,4 @@
+insert into public.erp_settings (id,data,updated_at) values ('main','{"company":"Solar Sài Gòn","brand":"SOLAR SÀI GÒN","short":"Solar Sài Gòn","legal":"Solar Sài Gòn","address":"TP. Hồ Chí Minh","phone":"","website":"","email":"","price":3100,"eff":0.9,"vat":8,"sun":4,"area":2.6,"ratio":1.26,"laborPanel":450000,"comboPanel":320000,"comboCost":220000}'::jsonb,now())
+on conflict (id) do update set data=excluded.data, updated_at=now();
+insert into public.erp_seq (id,q,t,u,p,updated_at) values ('main',0,0,0,0,now())
+on conflict (id) do update set q=excluded.q,t=excluded.t,u=excluded.u,p=excluded.p,updated_at=now();

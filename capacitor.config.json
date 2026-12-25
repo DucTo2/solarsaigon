@@ -1,0 +1,34 @@
+{
+  "appId": "com.quangthanhsolar.erp",
+  "appName": "Solar Sài Gòn ERP",
+  "webDir": "www",
+  "server": {
+    "url": "https://solar-sai-gon-erp.web.app",
+    "androidScheme": "https",
+    "allowNavigation": [
+      "solar-sai-gon-erp.web.app",
+      "solar-sai-gon-erp.firebaseapp.com",
+      "*.supabase.co",
+      "mawmyaynornoxowvmjva.supabase.co"
+    ]
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#111214",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#111214"
+    }
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#111214"
+  },
+  "ios": {
+    "backgroundColor": "#111214"
+  }
+}
